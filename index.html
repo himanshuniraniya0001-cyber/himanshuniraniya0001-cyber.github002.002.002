@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Girlfriend Day, Chayal! ❤️</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: #0d1117;
+            color: #c9d1d9;
+            font-family: 'Fira Code', 'Cascadia Code', 'Courier New', Monaco, monospace;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .terminal-window {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            width: 100%;
+            max-width: 750px;
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+            overflow: hidden;
+        }
+
+        .title-bar {
+            background-color: #21262d;
+            padding: 12px 18px;
+            border-bottom: 1px solid #30363d;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .dots {
+            display: flex;
+            gap: 8px;
+        }
+
+        .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+
+        .red { background-color: #ff5f56; }
+        .yellow { background-color: #ffbd2e; }
+        .green { background-color: #27c93f; }
+
+        .file-name {
+            color: #8b949e;
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        .code-container {
+            padding: 24px;
+            line-height: 1.6;
+            font-size: 14px;
+            overflow-x: auto;
+        }
+
+        .keyword { color: #ff7b72; font-weight: bold; }
+        .function { color: #d2a8ff; font-weight: bold; }
+        .string { color: #a5d6ff; }
+        .comment { color: #8b949e; font-style: italic; }
+        .number { color: #79c0ff; }
+        .property { color: #79c0ff; }
+        .operator { color: #ff7b72; }
+
+        .indent {
+            padding-left: 20px;
+        }
+
+        .terminal-output {
+            margin-top: 20px;
+            background-color: #0d1117;
+            border: 1px dashed #ff7b72;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .output-title {
+            color: #ffa657;
+            font-weight: bold;
+            margin-bottom: 8px;
+            font-size: 12px;
+            border-bottom: 1px solid #21262d;
+            padding-bottom: 4px;
+        }
+
+        .output-text {
+            color: #7ee787;
+            font-size: 13px;
+        }
+
+        .highlight {
+            color: #ff7b72;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 12px;
+            color: #8b949e;
+            border-top: 1px solid #21262d;
+            background-color: #161b22;
+        }
+    </style>
+</head>
+<body>
+
+<div class="terminal-window">
+    <div class="title-bar">
+        <div class="dots">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+        </div>
+        <div class="file-name">chayal_verma_girlfriend_day.js</div>
+    </div>
+
+    <div class="code-container">
+        <span class="comment">// Global Girlfriend Configuration</span><br>
+        <span class="keyword">const</span> girlfriend = {<br>
+        <span class="indent"></span><span class="property">name</span>: <span class="string">"Chayal Verma"</span>,<br>
+        <span class="indent"></span><span class="property">nicknames</span>: [<span class="string">"Bandri 🐒"</span>, <span class="string">"Chudel 🧙‍♀️"</span>, <span class="string">"Madam Ji 🫡"</span>],<br>
+        <span class="indent"></span><span class="property">cuteness</span>: <span class="number">Infinity</span>,<br>
+        <span class="indent"></span><span class="property">dangerLevel</span>: <span class="string">"High (When Angry ⚠️)"</span><br>
+        };<br><br>
+
+        <span class="comment">// Mode Selector Algorithm</span><br>
+        <span class="keyword">function</span> <span class="function">getChayalMood</span>(action) {<br>
+        <span class="indent"></span><span class="keyword">if</span> (action === <span class="string">"jumping"</span>) <span class="keyword">return</span> girlfriend.nicknames[<span class="number">0</span>]; <span class="comment">// Bandri</span><br>
+        <span class="indent"></span><span class="keyword">if</span> (action === <span class="string">"scaring_me"</span>) <span class="keyword">return</span> girlfriend.nicknames[<span class="number">1</span>]; <span class="comment">// Chudel</span><br>
+        <span class="indent"></span><span class="keyword">return</span> girlfriend.nicknames[<span class="number">2</span>]; <span class="comment">// Madam Ji</span><br>
+        }<br><br>
+
+        <span class="comment">// Executing Happy Girlfriend Day Script</span><br>
+        <span class="keyword">try</span> {<br>
+        <span class="indent"></span><span class="function">celebrateGirlfriendDay</span>({<br>
+        <span class="indent"></span><span class="indent"></span>target: girlfriend.name,<br>
+        <span class="indent"></span><span class="indent"></span>status: <span class="string">"Best Girlfriend Ever ❤️"</span><br>
+        <span class="indent"></span>});<br>
+        } <span class="keyword">catch</span> (MoodSwingException e) {<br>
+        <span class="indent"></span>console.<span class="function">log</span>(<span class="string">"Emergency: Chocolates offer karo aur 'Sorry Madam Ji' bolo! 🍫"</span>);<br>
+        }<br>
+
+        <div class="terminal-output">
+            <div class="output-title">&gt; CONSOLE OUTPUT (Girlfriend Day Special)</div>
+            <div class="output-text">
+                [SYSTEM]: Happy Girlfriend Day to <span class="highlight">Chayal Verma</span>!<br>
+                [INFO]: Kabhi <span class="highlight">Bandri</span> 🐒 ban ke uchalti ho, kabhi <span class="highlight">Chudel</span> 🧙‍♀️ ban ke darati ho...<br>
+                [INFO]: Lekin gusse ke time hum seedha <span class="highlight">Madam Ji</span> 🫡 bol ke silent ho jaate hain!<br>
+                [STATUS]: Jaisi bhi ho, tum hi meri sabse favorite bug ho! ❤️
+            </div>
+        </div>
+    </div>
+
+    <div class="footer">
+        Made with ❤️ for <b>Chayal Verma</b> | Happy Girlfriend Day!
+    </div>
+</div>
+
+</body>
+</html>
